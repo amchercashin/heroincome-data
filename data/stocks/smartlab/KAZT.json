@@ -1,7 +1,7 @@
 {
   "ticker": "KAZT",
   "page": "https://smart-lab.ru/q/KAZT/dividend/",
-  "scrapedAt": "2026-11-23T18:20:16Z",
+  "scrapedAt": "2026-11-30T19:24:23Z",
   "payments": [
     {
       "recordDate": "2026-12-01",
@@ -9,7 +9,7 @@
       "period": "2026 н/расп",
       "amount": 20.0,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2025-09-23",
