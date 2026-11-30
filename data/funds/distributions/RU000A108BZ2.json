@@ -1,11 +1,20 @@
 {
   "isin": "RU000A108BZ2",
-  "ticker": "XTRIUMF",
+  "ticker": null,
   "name": "ПАРУС-ТРИУМФ",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/triumph/",
-  "scrapedAt": "2026-11-11T21:51:38Z",
+  "scrapedAt": "2026-11-30T17:27:30Z",
   "distributions": [
+    {
+      "paymentDate": "2026-12-10",
+      "recordDate": "2026-11-30",
+      "unitPrice": 900.0,
+      "amountBeforeTax": 8.7,
+      "amountAfterTax": null,
+      "yieldPrc": 11.6,
+      "status": "planned"
+    },
     {
       "paymentDate": "2026-11-12",
       "recordDate": "2026-10-30",

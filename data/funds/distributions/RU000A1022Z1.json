@@ -4,8 +4,17 @@
   "name": "ПАРУС-ОЗН",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/ozon/",
-  "scrapedAt": "2026-11-11T21:51:37Z",
+  "scrapedAt": "2026-11-30T17:27:30Z",
   "distributions": [
+    {
+      "paymentDate": "2026-12-10",
+      "recordDate": "2026-11-30",
+      "unitPrice": 8100.0,
+      "amountBeforeTax": 100.01,
+      "amountAfterTax": null,
+      "yieldPrc": 14.8,
+      "status": "planned"
+    },
     {
       "paymentDate": "2026-11-12",
       "recordDate": "2026-10-30",

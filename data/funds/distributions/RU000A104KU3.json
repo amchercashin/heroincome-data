@@ -4,8 +4,17 @@
   "name": "ПАРУС-НОРДВЕЙ",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/nordway/",
-  "scrapedAt": "2026-11-11T21:51:37Z",
+  "scrapedAt": "2026-11-30T17:27:29Z",
   "distributions": [
+    {
+      "paymentDate": "2026-12-10",
+      "recordDate": "2026-11-30",
+      "unitPrice": 1230.0,
+      "amountBeforeTax": 12.67,
+      "amountAfterTax": null,
+      "yieldPrc": 12.4,
+      "status": "planned"
+    },
     {
       "paymentDate": "2026-11-12",
       "recordDate": "2026-10-30",

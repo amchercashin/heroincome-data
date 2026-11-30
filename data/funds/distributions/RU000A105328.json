@@ -4,8 +4,17 @@
   "name": "ПАРУС-ЛОГИСТИКА",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/logistic/",
-  "scrapedAt": "2026-11-11T21:51:36Z",
+  "scrapedAt": "2026-11-30T17:27:28Z",
   "distributions": [
+    {
+      "paymentDate": "2026-12-10",
+      "recordDate": "2026-11-30",
+      "unitPrice": 1300.0,
+      "amountBeforeTax": 14.03,
+      "amountAfterTax": null,
+      "yieldPrc": 13.0,
+      "status": "planned"
+    },
     {
       "paymentDate": "2026-11-12",
       "recordDate": "2026-10-30",
