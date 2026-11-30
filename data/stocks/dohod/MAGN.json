@@ -1,16 +1,9 @@
 {
   "ticker": "MAGN",
-  "scrapedAt": "2026-11-23T16:08:50Z",
+  "scrapedAt": "2026-11-30T17:04:18Z",
   "payments": [
     {
       "recordDate": "2027-10-17",
-      "declaredDate": null,
-      "amount": 0.0,
-      "year": null,
-      "isForecast": true
-    },
-    {
-      "recordDate": "2027-07-17",
       "declaredDate": null,
       "amount": 0.0,
       "year": null,

@@ -1,11 +1,11 @@
 {
   "ticker": "FLOT",
-  "scrapedAt": "2026-11-23T16:08:00Z",
+  "scrapedAt": "2026-11-30T17:03:36Z",
   "payments": [
     {
       "recordDate": "2027-07-16",
       "declaredDate": null,
-      "amount": 7.52,
+      "amount": 8.58,
       "year": null,
       "isForecast": true
     },

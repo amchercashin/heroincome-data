@@ -1,11 +1,11 @@
 {
   "ticker": "LEAS",
-  "scrapedAt": "2026-11-23T16:08:36Z",
+  "scrapedAt": "2026-11-30T17:04:06Z",
   "payments": [
     {
       "recordDate": "2027-06-08",
       "declaredDate": null,
-      "amount": 20.0,
+      "amount": 0.0,
       "year": null,
       "isForecast": true
     },

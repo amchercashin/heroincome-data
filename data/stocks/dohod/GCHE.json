@@ -1,18 +1,18 @@
 {
   "ticker": "GCHE",
-  "scrapedAt": "2026-11-23T16:08:05Z",
+  "scrapedAt": "2026-11-30T17:03:39Z",
   "payments": [
     {
       "recordDate": "2027-10-11",
       "declaredDate": null,
-      "amount": 119.32,
+      "amount": 156.87,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-04-07",
       "declaredDate": null,
-      "amount": 226.48,
+      "amount": 320.49,
       "year": null,
       "isForecast": true
     },

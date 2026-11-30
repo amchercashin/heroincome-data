@@ -1,18 +1,18 @@
 {
   "ticker": "BSPB",
-  "scrapedAt": "2026-11-23T16:07:23Z",
+  "scrapedAt": "2026-11-30T17:03:04Z",
   "payments": [
     {
       "recordDate": "2027-10-05",
       "declaredDate": null,
-      "amount": 19.34,
+      "amount": 19.13,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-05-12",
       "declaredDate": null,
-      "amount": 19.02,
+      "amount": 16.78,
       "year": null,
       "isForecast": true
     },
