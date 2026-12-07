@@ -4,7 +4,7 @@
   "name": "ПАРУС-МЕСТО ВСТРЕЧИ",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/mv/",
-  "scrapedAt": "2026-11-30T17:27:29Z",
+  "scrapedAt": "2026-12-07T17:34:37Z",
   "distributions": [
     {
       "paymentDate": "2026-12-10",
@@ -13,7 +13,7 @@
       "amountBeforeTax": 8.25,
       "amountAfterTax": null,
       "yieldPrc": 11.0,
-      "status": "planned"
+      "status": "paid"
     },
     {
       "paymentDate": "2026-11-12",

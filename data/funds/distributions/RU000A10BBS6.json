@@ -4,7 +4,7 @@
   "name": "ПАРУС-НиНо",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/nino/",
-  "scrapedAt": "2026-11-30T17:27:29Z",
+  "scrapedAt": "2026-12-07T17:34:37Z",
   "distributions": [
     {
       "paymentDate": "2026-12-10",
@@ -13,7 +13,7 @@
       "amountBeforeTax": 9.38,
       "amountAfterTax": null,
       "yieldPrc": 12.5,
-      "status": "planned"
+      "status": "paid"
     },
     {
       "paymentDate": "2026-11-12",

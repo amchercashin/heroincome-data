@@ -4,7 +4,7 @@
   "name": "ПАРУС-КРАСНОЯРСК",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/krasnoyarsk/",
-  "scrapedAt": "2026-11-30T17:27:28Z",
+  "scrapedAt": "2026-12-07T17:34:36Z",
   "distributions": [
     {
       "paymentDate": "2026-12-10",
@@ -13,7 +13,7 @@
       "amountBeforeTax": 9.56,
       "amountAfterTax": null,
       "yieldPrc": 12.1,
-      "status": "planned"
+      "status": "paid"
     },
     {
       "paymentDate": "2026-11-12",
