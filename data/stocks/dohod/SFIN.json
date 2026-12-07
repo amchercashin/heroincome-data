@@ -1,11 +1,11 @@
 {
   "ticker": "SFIN",
-  "scrapedAt": "2026-11-30T17:05:34Z",
+  "scrapedAt": "2026-12-07T17:13:25Z",
   "payments": [
     {
       "recordDate": "2027-05-15",
       "declaredDate": null,
-      "amount": 27.74,
+      "amount": 37.5,
       "year": null,
       "isForecast": true
     },

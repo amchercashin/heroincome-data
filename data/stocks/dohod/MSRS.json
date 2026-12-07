@@ -1,11 +1,11 @@
 {
   "ticker": "MSRS",
-  "scrapedAt": "2026-11-30T17:04:43Z",
+  "scrapedAt": "2026-12-07T17:12:31Z",
   "payments": [
     {
       "recordDate": "2027-07-02",
       "declaredDate": null,
-      "amount": 0.2352,
+      "amount": 0.2236,
       "year": null,
       "isForecast": true
     },

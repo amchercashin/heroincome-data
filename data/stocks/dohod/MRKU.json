@@ -1,11 +1,11 @@
 {
   "ticker": "MRKU",
-  "scrapedAt": "2026-11-30T17:04:35Z",
+  "scrapedAt": "2026-12-07T17:12:22Z",
   "payments": [
     {
       "recordDate": "2027-07-01",
       "declaredDate": null,
-      "amount": 0.0935,
+      "amount": 0.0877,
       "year": null,
       "isForecast": true
     },

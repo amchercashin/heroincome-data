@@ -1,11 +1,11 @@
 {
   "ticker": "MSNG",
-  "scrapedAt": "2026-11-30T17:04:42Z",
+  "scrapedAt": "2026-12-07T17:12:29Z",
   "payments": [
     {
       "recordDate": "2027-07-14",
       "declaredDate": null,
-      "amount": 0.105,
+      "amount": 0.1406,
       "year": null,
       "isForecast": true
     },

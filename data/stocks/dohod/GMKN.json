@@ -1,18 +1,18 @@
 {
   "ticker": "GMKN",
-  "scrapedAt": "2026-11-30T17:03:43Z",
+  "scrapedAt": "2026-12-07T17:11:27Z",
   "payments": [
     {
       "recordDate": "2027-10-12",
       "declaredDate": null,
-      "amount": 2.3,
+      "amount": 1.59,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-06-15",
       "declaredDate": null,
-      "amount": 3.83,
+      "amount": 3.63,
       "year": null,
       "isForecast": true
     },

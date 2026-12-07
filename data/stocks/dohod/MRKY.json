@@ -1,11 +1,11 @@
 {
   "ticker": "MRKY",
-  "scrapedAt": "2026-11-30T17:04:38Z",
+  "scrapedAt": "2026-12-07T17:12:25Z",
   "payments": [
     {
       "recordDate": "2027-06-24",
       "declaredDate": null,
-      "amount": 0.0096817,
+      "amount": 0.009522,
       "year": null,
       "isForecast": true
     },

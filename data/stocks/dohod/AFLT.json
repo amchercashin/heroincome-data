@@ -1,11 +1,11 @@
 {
   "ticker": "AFLT",
-  "scrapedAt": "2026-11-30T17:02:47Z",
+  "scrapedAt": "2026-12-07T17:10:29Z",
   "payments": [
     {
       "recordDate": "2027-07-16",
       "declaredDate": null,
-      "amount": 2.1,
+      "amount": 1.36,
       "year": null,
       "isForecast": true
     },

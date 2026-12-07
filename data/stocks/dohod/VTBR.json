@@ -1,11 +1,11 @@
 {
   "ticker": "VTBR",
-  "scrapedAt": "2026-11-30T17:06:10Z",
+  "scrapedAt": "2026-12-07T17:14:02Z",
   "payments": [
     {
       "recordDate": "2027-07-20",
       "declaredDate": null,
-      "amount": 9.31,
+      "amount": 9.34,
       "year": null,
       "isForecast": true
     },

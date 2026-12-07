@@ -1,6 +1,6 @@
 {
   "ticker": "TRNFP",
-  "scrapedAt": "2026-11-30T17:06:00Z",
+  "scrapedAt": "2026-12-07T17:13:51Z",
   "payments": [
     {
       "recordDate": "2027-10-20",
@@ -12,7 +12,7 @@
     {
       "recordDate": "2027-07-20",
       "declaredDate": null,
-      "amount": 175.17,
+      "amount": 175.67,
       "year": null,
       "isForecast": true
     },

@@ -1,18 +1,18 @@
 {
   "ticker": "POSI",
-  "scrapedAt": "2026-11-30T17:05:12Z",
+  "scrapedAt": "2026-12-07T17:13:01Z",
   "payments": [
     {
       "recordDate": "2027-05-25",
       "declaredDate": null,
-      "amount": 88.02,
+      "amount": 100.0,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-05-17",
       "declaredDate": null,
-      "amount": 38.7,
+      "amount": 54.0,
       "year": null,
       "isForecast": true
     },

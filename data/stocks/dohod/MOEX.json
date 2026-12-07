@@ -1,11 +1,11 @@
 {
   "ticker": "MOEX",
-  "scrapedAt": "2026-11-30T17:04:28Z",
+  "scrapedAt": "2026-12-07T17:12:15Z",
   "payments": [
     {
       "recordDate": "2027-07-09",
       "declaredDate": null,
-      "amount": 20.44,
+      "amount": 22.06,
       "year": null,
       "isForecast": true
     },

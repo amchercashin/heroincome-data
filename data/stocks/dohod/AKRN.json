@@ -1,18 +1,18 @@
 {
   "ticker": "AKRN",
-  "scrapedAt": "2026-11-30T17:02:49Z",
+  "scrapedAt": "2026-12-07T17:10:31Z",
   "payments": [
     {
       "recordDate": "2027-11-02",
       "declaredDate": null,
-      "amount": 270.36,
+      "amount": 291.56,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-06-09",
       "declaredDate": null,
-      "amount": 281.4,
+      "amount": 303.46,
       "year": null,
       "isForecast": true
     },

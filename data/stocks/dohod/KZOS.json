@@ -1,11 +1,11 @@
 {
   "ticker": "KZOS",
-  "scrapedAt": "2026-11-30T17:04:03Z",
+  "scrapedAt": "2026-12-07T17:11:48Z",
   "payments": [
     {
       "recordDate": "2027-06-29",
       "declaredDate": null,
-      "amount": 1.82,
+      "amount": 1.36,
       "year": null,
       "isForecast": true
     },

@@ -1,18 +1,18 @@
 {
   "ticker": "SIBN",
-  "scrapedAt": "2026-11-30T17:05:38Z",
+  "scrapedAt": "2026-12-07T17:13:28Z",
   "payments": [
     {
       "recordDate": "2027-10-13",
       "declaredDate": null,
-      "amount": 36.36,
+      "amount": 41.52,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-07-06",
       "declaredDate": null,
-      "amount": 48.23,
+      "amount": 61.0,
       "year": null,
       "isForecast": true
     },

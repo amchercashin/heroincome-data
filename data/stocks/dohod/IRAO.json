@@ -1,11 +1,11 @@
 {
   "ticker": "IRAO",
-  "scrapedAt": "2026-11-30T17:03:51Z",
+  "scrapedAt": "2026-12-07T17:11:36Z",
   "payments": [
     {
       "recordDate": "2027-06-09",
       "declaredDate": null,
-      "amount": 0.2913,
+      "amount": 0.2573,
       "year": null,
       "isForecast": true
     },

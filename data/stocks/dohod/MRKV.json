@@ -1,11 +1,11 @@
 {
   "ticker": "MRKV",
-  "scrapedAt": "2026-11-30T17:04:37Z",
+  "scrapedAt": "2026-12-07T17:12:24Z",
   "payments": [
     {
       "recordDate": "2027-07-02",
       "declaredDate": null,
-      "amount": 0.0296,
+      "amount": 0.0277,
       "year": null,
       "isForecast": true
     },

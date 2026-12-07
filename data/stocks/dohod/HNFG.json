@@ -1,11 +1,11 @@
 {
   "ticker": "HNFG",
-  "scrapedAt": "2026-11-30T17:03:48Z",
+  "scrapedAt": "2026-12-07T17:11:32Z",
   "payments": [
     {
       "recordDate": "2027-06-08",
       "declaredDate": null,
-      "amount": 12.0,
+      "amount": 12.82,
       "year": null,
       "isForecast": true
     },

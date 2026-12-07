@@ -1,11 +1,11 @@
 {
   "ticker": "LSNGP",
-  "scrapedAt": "2026-11-30T17:04:13Z",
+  "scrapedAt": "2026-12-07T17:11:59Z",
   "payments": [
     {
       "recordDate": "2027-06-17",
       "declaredDate": null,
-      "amount": 42.09,
+      "amount": 41.69,
       "year": null,
       "isForecast": true
     },

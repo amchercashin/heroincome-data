@@ -1,11 +1,11 @@
 {
   "ticker": "SOFL",
-  "scrapedAt": "2026-11-30T17:05:45Z",
+  "scrapedAt": "2026-12-07T17:13:35Z",
   "payments": [
     {
       "recordDate": "2027-07-09",
       "declaredDate": null,
-      "amount": 0.3477,
+      "amount": 0.7641,
       "year": null,
       "isForecast": true
     },

@@ -1,18 +1,18 @@
 {
   "ticker": "NVTK",
-  "scrapedAt": "2026-11-30T17:05:00Z",
+  "scrapedAt": "2026-12-07T17:12:49Z",
   "payments": [
     {
       "recordDate": "2027-10-12",
       "declaredDate": null,
-      "amount": 36.5,
+      "amount": 32.43,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-04-13",
       "declaredDate": null,
-      "amount": 41.56,
+      "amount": 63.91,
       "year": null,
       "isForecast": true
     },

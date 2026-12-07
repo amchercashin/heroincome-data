@@ -1,11 +1,11 @@
 {
   "ticker": "SBERP",
-  "scrapedAt": "2026-11-30T17:05:31Z",
+  "scrapedAt": "2026-12-07T17:13:21Z",
   "payments": [
     {
       "recordDate": "2027-07-20",
       "declaredDate": null,
-      "amount": 44.68,
+      "amount": 45.2,
       "year": null,
       "isForecast": true
     },
