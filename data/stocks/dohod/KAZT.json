@@ -1,7 +1,14 @@
 {
   "ticker": "KAZT",
-  "scrapedAt": "2026-12-07T17:11:37Z",
+  "scrapedAt": "2026-12-14T22:53:17Z",
   "payments": [
+    {
+      "recordDate": "2027-12-01",
+      "declaredDate": null,
+      "amount": 14.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-09-23",
       "declaredDate": null,
@@ -18,10 +25,10 @@
     },
     {
       "recordDate": "2026-12-01",
-      "declaredDate": null,
+      "declaredDate": "2026-10-16",
       "amount": 20.0,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2025-09-23",

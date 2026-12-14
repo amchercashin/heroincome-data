@@ -1,7 +1,14 @@
 {
   "ticker": "LKOH",
-  "scrapedAt": "2026-12-07T17:11:55Z",
+  "scrapedAt": "2026-12-14T22:53:34Z",
   "payments": [
+    {
+      "recordDate": "2027-12-09",
+      "declaredDate": null,
+      "amount": 557.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-05-04",
       "declaredDate": null,
@@ -11,10 +18,10 @@
     },
     {
       "recordDate": "2026-12-09",
-      "declaredDate": null,
+      "declaredDate": "2026-10-09",
       "amount": 535.0,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2026-05-04",
@@ -67,15 +74,15 @@
     },
     {
       "recordDate": "2022-12-21",
-      "declaredDate": "2022-11-02",
-      "amount": 256.0,
+      "declaredDate": "2022-10-28",
+      "amount": 537.0,
       "year": 2022,
       "isForecast": false
     },
     {
       "recordDate": "2022-12-21",
-      "declaredDate": "2022-10-28",
-      "amount": 537.0,
+      "declaredDate": "2022-11-02",
+      "amount": 256.0,
       "year": 2022,
       "isForecast": false
     },

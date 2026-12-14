@@ -1,20 +1,27 @@
 {
   "ticker": "HNFG",
-  "scrapedAt": "2026-12-07T17:11:32Z",
+  "scrapedAt": "2026-12-14T22:53:12Z",
   "payments": [
+    {
+      "recordDate": "2027-12-07",
+      "declaredDate": null,
+      "amount": 22.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-06-08",
       "declaredDate": null,
-      "amount": 12.82,
+      "amount": 15.0,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2026-12-07",
-      "declaredDate": null,
+      "declaredDate": "2026-10-16",
       "amount": 8.0,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2026-06-08",

@@ -1,11 +1,11 @@
 {
   "ticker": "BISVP",
-  "scrapedAt": "2026-12-07T17:10:45Z",
+  "scrapedAt": "2026-12-14T22:52:26Z",
   "payments": [
     {
       "recordDate": "2027-01-13",
       "declaredDate": null,
-      "amount": 0.7847,
+      "amount": 0.0,
       "year": null,
       "isForecast": true
     },

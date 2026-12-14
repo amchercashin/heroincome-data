@@ -1,7 +1,14 @@
 {
   "ticker": "CNRU",
-  "scrapedAt": "2026-12-07T17:10:56Z",
+  "scrapedAt": "2026-12-14T22:52:36Z",
   "payments": [
+    {
+      "recordDate": "2027-11-30",
+      "declaredDate": null,
+      "amount": 32.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-06-22",
       "declaredDate": null,
@@ -11,10 +18,10 @@
     },
     {
       "recordDate": "2026-11-30",
-      "declaredDate": null,
+      "declaredDate": "2026-10-16",
       "amount": 33.0,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2026-06-22",

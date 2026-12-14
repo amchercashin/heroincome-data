@@ -1,7 +1,14 @@
 {
   "ticker": "AVAN",
-  "scrapedAt": "2026-12-07T17:10:38Z",
+  "scrapedAt": "2026-12-14T22:52:19Z",
   "payments": [
+    {
+      "recordDate": "2027-12-07",
+      "declaredDate": null,
+      "amount": 0.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-04-28",
       "declaredDate": null,
@@ -11,13 +18,6 @@
     },
     {
       "recordDate": "2026-12-23",
-      "declaredDate": null,
-      "amount": 0.0,
-      "year": null,
-      "isForecast": true
-    },
-    {
-      "recordDate": "2026-12-07",
       "declaredDate": null,
       "amount": 0.0,
       "year": null,
