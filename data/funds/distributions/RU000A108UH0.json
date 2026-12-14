@@ -4,7 +4,7 @@
   "name": "ПАРУС-КРАСНОЯРСК",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/krasnoyarsk/",
-  "scrapedAt": "2026-12-07T17:34:36Z",
+  "scrapedAt": "2026-12-14T23:29:13Z",
   "distributions": [
     {
       "paymentDate": "2026-12-10",
@@ -16,7 +16,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-11-12",
+      "paymentDate": "2026-11-11",
       "recordDate": "2026-10-30",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -25,7 +25,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-10-12",
+      "paymentDate": "2026-10-11",
       "recordDate": "2026-09-30",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -34,7 +34,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-09-11",
+      "paymentDate": "2026-09-10",
       "recordDate": "2026-08-31",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -43,7 +43,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-08-13",
+      "paymentDate": "2026-08-12",
       "recordDate": "2026-07-31",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -52,7 +52,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-07-13",
+      "paymentDate": "2026-07-12",
       "recordDate": "2026-06-30",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -61,7 +61,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-06-11",
+      "paymentDate": "2026-06-10",
       "recordDate": "2026-05-29",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -70,7 +70,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-05-15",
+      "paymentDate": "2026-05-14",
       "recordDate": "2026-04-30",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -79,7 +79,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-04-13",
+      "paymentDate": "2026-04-12",
       "recordDate": "2026-03-31",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -88,7 +88,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-03-13",
+      "paymentDate": "2026-03-12",
       "recordDate": "2026-02-27",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -97,7 +97,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-02-12",
+      "paymentDate": "2026-02-11",
       "recordDate": "2026-01-30",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.56,
@@ -106,7 +106,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-01-22",
+      "paymentDate": "2026-01-21",
       "recordDate": "2025-12-30",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.37,
@@ -115,7 +115,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-12-11",
+      "paymentDate": "2025-12-10",
       "recordDate": "2025-11-28",
       "unitPrice": 945.0,
       "amountBeforeTax": 9.37,
@@ -124,7 +124,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-11-14",
+      "paymentDate": "2025-11-13",
       "recordDate": "2025-10-31",
       "unitPrice": 910.0,
       "amountBeforeTax": 9.0,
@@ -133,7 +133,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-10-13",
+      "paymentDate": "2025-10-12",
       "recordDate": "2025-09-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.0,
@@ -142,7 +142,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-09-11",
+      "paymentDate": "2025-09-10",
       "recordDate": "2025-08-29",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.0,
@@ -151,7 +151,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-08-13",
+      "paymentDate": "2025-08-12",
       "recordDate": "2025-07-31",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.0,
@@ -160,7 +160,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-07-11",
+      "paymentDate": "2025-07-10",
       "recordDate": "2025-06-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.0,
@@ -169,7 +169,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-06-16",
+      "paymentDate": "2025-06-15",
       "recordDate": "2025-05-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.0,
@@ -178,7 +178,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2025-05-19",
+      "paymentDate": "2025-05-18",
       "recordDate": "2025-04-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.0,

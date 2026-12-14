@@ -4,7 +4,7 @@
   "name": "ПАРУС-НиНо",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/nino/",
-  "scrapedAt": "2026-12-07T17:34:37Z",
+  "scrapedAt": "2026-12-14T23:29:14Z",
   "distributions": [
     {
       "paymentDate": "2026-12-10",
@@ -16,7 +16,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-11-12",
+      "paymentDate": "2026-11-11",
       "recordDate": "2026-10-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.38,
@@ -25,7 +25,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-10-12",
+      "paymentDate": "2026-10-11",
       "recordDate": "2026-09-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.38,
@@ -34,7 +34,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-09-11",
+      "paymentDate": "2026-09-10",
       "recordDate": "2026-08-31",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.38,
@@ -43,7 +43,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-08-13",
+      "paymentDate": "2026-08-12",
       "recordDate": "2026-07-31",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.38,
@@ -52,7 +52,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-07-13",
+      "paymentDate": "2026-07-12",
       "recordDate": "2026-06-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.38,
@@ -61,7 +61,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-06-11",
+      "paymentDate": "2026-06-10",
       "recordDate": "2026-05-29",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.38,
@@ -70,7 +70,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-05-15",
+      "paymentDate": "2026-05-14",
       "recordDate": "2026-04-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 9.38,
