@@ -1,7 +1,7 @@
 {
   "ticker": "X5",
   "page": "https://smart-lab.ru/q/X5/dividend/",
-  "scrapedAt": "2026-12-07T19:47:03Z",
+  "scrapedAt": "2026-12-15T01:58:32Z",
   "payments": [
     {
       "recordDate": "2026-12-11",
@@ -9,7 +9,7 @@
       "period": "3кв 2026",
       "amount": 204.0,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2026-07-07",

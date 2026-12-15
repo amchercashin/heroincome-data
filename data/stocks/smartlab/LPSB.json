@@ -1,7 +1,7 @@
 {
   "ticker": "LPSB",
   "page": "https://smart-lab.ru/q/LPSB/dividend/",
-  "scrapedAt": "2026-12-07T19:47:03Z",
+  "scrapedAt": "2026-12-15T01:58:32Z",
   "payments": [
     {
       "recordDate": "2026-12-15",
@@ -9,7 +9,7 @@
       "period": "3кв 2026",
       "amount": 15.11,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2026-05-22",
