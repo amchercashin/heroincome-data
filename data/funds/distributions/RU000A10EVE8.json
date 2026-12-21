@@ -4,10 +4,10 @@
   "name": "ПАРУС-МЕСТО ВСТРЕЧИ",
   "managementCompany": "Parus",
   "source": "https://parus.properties/funds/mv/",
-  "scrapedAt": "2026-12-14T23:29:14Z",
+  "scrapedAt": "2026-12-21T13:34:17Z",
   "distributions": [
     {
-      "paymentDate": "2026-12-10",
+      "paymentDate": "2026-12-14",
       "recordDate": "2026-11-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 8.25,
@@ -16,7 +16,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-11-11",
+      "paymentDate": "2026-11-12",
       "recordDate": "2026-10-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 8.25,
@@ -25,7 +25,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-10-11",
+      "paymentDate": "2026-10-12",
       "recordDate": "2026-09-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 8.25,
@@ -34,7 +34,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-09-10",
+      "paymentDate": "2026-09-11",
       "recordDate": "2026-08-31",
       "unitPrice": 900.0,
       "amountBeforeTax": 8.25,
@@ -43,7 +43,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-08-12",
+      "paymentDate": "2026-08-13",
       "recordDate": "2026-07-31",
       "unitPrice": 900.0,
       "amountBeforeTax": 8.25,
@@ -52,7 +52,7 @@
       "status": "paid"
     },
     {
-      "paymentDate": "2026-07-12",
+      "paymentDate": "2026-07-13",
       "recordDate": "2026-06-30",
       "unitPrice": 900.0,
       "amountBeforeTax": 8.25,
