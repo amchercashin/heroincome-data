@@ -1,7 +1,7 @@
 {
   "ticker": "DIAS",
   "page": "https://smart-lab.ru/q/DIAS/dividend/",
-  "scrapedAt": "2026-12-15T01:58:32Z",
+  "scrapedAt": "2026-12-21T15:37:40Z",
   "payments": [
     {
       "recordDate": "2027-01-10",
@@ -17,7 +17,7 @@
       "period": "2кв 2026",
       "amount": 16.0,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2026-09-21",

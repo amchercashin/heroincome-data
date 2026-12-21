@@ -1,7 +1,7 @@
 {
   "ticker": "BTBR",
   "page": "https://smart-lab.ru/q/BTBR/dividend/",
-  "scrapedAt": "2026-12-15T01:58:32Z",
+  "scrapedAt": "2026-12-21T15:37:40Z",
   "payments": [
     {
       "recordDate": "2026-12-21",
@@ -9,7 +9,7 @@
       "period": "2025 год",
       "amount": 5.59,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2026-12-21",
@@ -17,7 +17,7 @@
       "period": "3кв 2026",
       "amount": 4.21,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2026-10-11",
