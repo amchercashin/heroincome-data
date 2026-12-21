@@ -1,7 +1,14 @@
 {
   "ticker": "AQUA",
-  "scrapedAt": "2026-12-14T22:52:16Z",
+  "scrapedAt": "2026-12-21T13:09:10Z",
   "payments": [
+    {
+      "recordDate": "2027-12-15",
+      "declaredDate": null,
+      "amount": 10.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-10-04",
       "declaredDate": null,
@@ -25,10 +32,10 @@
     },
     {
       "recordDate": "2026-12-15",
-      "declaredDate": null,
+      "declaredDate": "2026-11-02",
       "amount": 10.0,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2026-10-04",

@@ -1,7 +1,14 @@
 {
   "ticker": "X5",
-  "scrapedAt": "2026-12-14T22:55:41Z",
+  "scrapedAt": "2026-12-21T13:12:35Z",
   "payments": [
+    {
+      "recordDate": "2027-12-13",
+      "declaredDate": null,
+      "amount": 145.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-07-07",
       "declaredDate": null,
@@ -11,10 +18,10 @@
     },
     {
       "recordDate": "2026-12-11",
-      "declaredDate": null,
+      "declaredDate": "2026-11-06",
       "amount": 204.0,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2026-07-07",

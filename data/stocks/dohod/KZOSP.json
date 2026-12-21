@@ -1,18 +1,18 @@
 {
   "ticker": "KZOSP",
-  "scrapedAt": "2026-12-14T22:53:29Z",
+  "scrapedAt": "2026-12-21T13:10:24Z",
   "payments": [
     {
-      "recordDate": "2027-06-29",
+      "recordDate": "2027-12-15",
       "declaredDate": null,
-      "amount": 0.25,
+      "amount": 0.0,
       "year": null,
       "isForecast": true
     },
     {
-      "recordDate": "2026-12-15",
+      "recordDate": "2027-06-29",
       "declaredDate": null,
-      "amount": 0.0,
+      "amount": 0.25,
       "year": null,
       "isForecast": true
     },

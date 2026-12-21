@@ -1,18 +1,18 @@
 {
   "ticker": "LVHK",
-  "scrapedAt": "2026-12-14T22:53:41Z",
+  "scrapedAt": "2026-12-21T13:10:36Z",
   "payments": [
     {
-      "recordDate": "2027-06-29",
+      "recordDate": "2027-12-15",
       "declaredDate": null,
-      "amount": 0.2449,
+      "amount": 0.0,
       "year": null,
       "isForecast": true
     },
     {
-      "recordDate": "2026-12-15",
+      "recordDate": "2027-06-29",
       "declaredDate": null,
-      "amount": 0.0,
+      "amount": 0.2449,
       "year": null,
       "isForecast": true
     },

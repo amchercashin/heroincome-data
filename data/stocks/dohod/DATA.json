@@ -1,18 +1,18 @@
 {
   "ticker": "DATA",
-  "scrapedAt": "2026-12-14T22:52:41Z",
+  "scrapedAt": "2026-12-21T13:09:36Z",
   "payments": [
     {
       "recordDate": "2027-06-10",
       "declaredDate": null,
-      "amount": 4.05,
+      "amount": 0.991,
       "year": null,
       "isForecast": true
     },
     {
       "recordDate": "2027-06-10",
       "declaredDate": null,
-      "amount": 0.991,
+      "amount": 4.05,
       "year": null,
       "isForecast": true
     },

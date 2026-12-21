@@ -1,7 +1,14 @@
 {
   "ticker": "T",
-  "scrapedAt": "2026-12-14T22:55:17Z",
+  "scrapedAt": "2026-12-21T13:12:11Z",
   "payments": [
+    {
+      "recordDate": "2027-12-14",
+      "declaredDate": null,
+      "amount": 5.7,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-10-12",
       "declaredDate": null,
@@ -25,10 +32,10 @@
     },
     {
       "recordDate": "2026-12-14",
-      "declaredDate": null,
+      "declaredDate": "2026-11-10",
       "amount": 4.8,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2026-10-12",

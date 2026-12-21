@@ -1,7 +1,14 @@
 {
   "ticker": "PHOR",
-  "scrapedAt": "2026-12-14T22:54:34Z",
+  "scrapedAt": "2026-12-21T13:11:29Z",
   "payments": [
+    {
+      "recordDate": "2027-12-13",
+      "declaredDate": null,
+      "amount": 270.0,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-10-01",
       "declaredDate": null,
@@ -25,10 +32,10 @@
     },
     {
       "recordDate": "2026-12-13",
-      "declaredDate": null,
+      "declaredDate": "2026-10-30",
       "amount": 309.0,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2025-10-01",
