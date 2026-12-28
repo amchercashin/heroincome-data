@@ -1,7 +1,14 @@
 {
   "ticker": "BTBR",
-  "scrapedAt": "2026-12-21T13:09:26Z",
+  "scrapedAt": "2026-12-28T14:29:09Z",
   "payments": [
+    {
+      "recordDate": "2027-12-21",
+      "declaredDate": null,
+      "amount": 5.24,
+      "year": null,
+      "isForecast": true
+    },
     {
       "recordDate": "2027-10-11",
       "declaredDate": null,
@@ -25,10 +32,10 @@
     },
     {
       "recordDate": "2026-12-21",
-      "declaredDate": null,
+      "declaredDate": "2026-11-06",
       "amount": 9.8,
-      "year": null,
-      "isForecast": true
+      "year": 2026,
+      "isForecast": false
     },
     {
       "recordDate": "2026-10-11",

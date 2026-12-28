@@ -1,18 +1,18 @@
 {
   "ticker": "NKHP",
-  "scrapedAt": "2026-12-21T13:11:12Z",
+  "scrapedAt": "2026-12-28T14:30:56Z",
   "payments": [
     {
-      "recordDate": "2027-07-06",
+      "recordDate": "2027-12-21",
       "declaredDate": null,
-      "amount": 13.64,
+      "amount": 0.0,
       "year": null,
       "isForecast": true
     },
     {
-      "recordDate": "2026-12-21",
+      "recordDate": "2027-07-06",
       "declaredDate": null,
-      "amount": 0.0,
+      "amount": 13.64,
       "year": null,
       "isForecast": true
     },
