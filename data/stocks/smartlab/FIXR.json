@@ -1,7 +1,7 @@
 {
   "ticker": "FIXR",
   "page": "https://smart-lab.ru/q/FIXR/dividend/",
-  "scrapedAt": "2026-12-21T15:37:40Z",
+  "scrapedAt": "2026-12-28T16:51:10Z",
   "payments": [
     {
       "recordDate": "2026-12-28",
@@ -9,7 +9,7 @@
       "period": "3кв 2026",
       "amount": 0.1,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2026-05-19",

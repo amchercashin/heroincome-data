@@ -1,7 +1,7 @@
 {
   "ticker": "OZPH",
   "page": "https://smart-lab.ru/q/OZPH/dividend/",
-  "scrapedAt": "2026-12-21T15:37:40Z",
+  "scrapedAt": "2026-12-28T16:51:10Z",
   "payments": [
     {
       "recordDate": "2026-12-29",
@@ -9,7 +9,7 @@
       "period": "3кв 2026",
       "amount": 0.51,
       "currency": "RUB",
-      "status": "recommended"
+      "status": "paid"
     },
     {
       "recordDate": "2026-09-29",
